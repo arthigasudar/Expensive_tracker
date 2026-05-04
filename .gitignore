@@ -1,0 +1,12 @@
+# Build folders
+bin/
+obj/
+
+# User data (keeps your personal expense tracker data private)
+expenses.json
+
+# IDE specific files
+.vs/
+.idea/
+*.user
+*.suo
